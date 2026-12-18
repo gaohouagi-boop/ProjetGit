@@ -1,13 +1,18 @@
 import java.util.ArrayList;
+import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
 
         ArrayList<Integer> notes = new ArrayList<>();
+        Scanner sc = new Scanner(System.in);
 
-        notes.add(12);
-        notes.add(15);
-        notes.add(18);
+        for (int i = 1; i <= 3; i++) {
+            System.out.print("Note " + i + " : ");
+            notes.add(sc.nextInt());
+        }
+
+        sc.close();
 
         System.out.println("Notes : " + notes);
     }
